@@ -42,13 +42,6 @@ function applyLocale(dictionary, language) {
   localeButtons.forEach((button) => {
     button.setAttribute("aria-pressed", String(button.dataset.language === language));
   });
-
-  document.querySelectorAll(".typewriter-line").forEach((line) => {
-    line.style.setProperty("--type-steps", Array.from(line.textContent.trim()).length);
-    line.style.animation = "none";
-    void line.offsetWidth;
-    line.style.animation = "";
-  });
 }
 
 async function setLanguage(language) {

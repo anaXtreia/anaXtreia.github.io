@@ -14,18 +14,15 @@
     "languageAria": "Escolher idioma"
   },
   "hero": {
-    "eyebrow": "PROGRAMADORA · DADOS · ALGARVE, PORTUGAL",
+    "eyebrow": "PROGRAMADORA · DADOS",
     "greeting": "Olá, sou a",
     "name": "Ana.",
     "titleLine": "Dou sentido aos dados.",
-    "titleAccessible": "Olá, sou a Ana. Dou sentido aos dados.",
     "copy": "Sou programadora e tenho uma pós-graduação em Ciência de Dados. Gosto de transformar informação desorganizada em algo claro e útil.",
-    "explore": "Explora o meu trabalho",
-    "orbitDevelopment": "Software",
-    "orbitData": "Dados"
+    "explore": "Explora o meu trabalho"
   },
   "about": {
-    "label": "01 / SOBRE MIM",
+    "label": "SOBRE MIM",
     "titleFirst": "Curiosa por natureza.",
     "titleSecond": "Engenheira por escolha.",
     "paragraph1": "Sou programadora, licenciada em Engenharia Informática pela Universidade do Algarve, e tenho uma pós-graduação em Ciência de Dados pelo Instituto Politécnico de Portalegre.",
@@ -37,7 +34,7 @@
     "development": "Desenvolvimento"
   },
   "experience": {
-    "label": "02 / PERCURSO PROFISSIONAL",
+    "label": "PERCURSO PROFISSIONAL",
     "title": "Experiência",
     "developer": "Programadora de Software",
     "currentDate": "SET 2023 — ATUALIDADE",
@@ -59,25 +56,35 @@
     "certificates": "Power BI · Introdução à Ciência de Dados · Transformação Digital"
   },
   "projects": {
-    "label": "03 / TRABALHOS EM DESTAQUE",
+    "label": "TRABALHOS EM DESTAQUE",
     "title": "Projetos",
-    "dataLinkAria": "Ver trabalhos de Ciência de Dados no GitHub",
     "dataTitle": "Trabalhos de Ciência de Dados",
     "dataDescription": "Trabalhos práticos da pós-graduação em análise de dados e aprendizagem automática: análise de incêndios detetados por satélite, previsão do percurso académico de estudantes e experiências de classificação com CNN e NLP.",
-    "githubLink": "VER NO GITHUB ↗",
+    "githubLink": "VER NO GITHUB",
     "caseStudy": "ESTUDO DE CASO",
+    "householdTitle": "Despesas das famílias em Portugal (2022–2023)",
     "extractionTitle": "Extração automatizada de dados",
-    "extractionDescription": "Um bot que recolhe dados de uma plataforma pública segundo um horário, substituindo pesquisas manuais para um cliente e mantendo a informação atualizada.",
-    "clientProject": "PROJETO PARA CLIENTE",
     "financeTitle": "Aplicação de finanças pessoais",
     "financeDescription": "Projeto de equipa da pós-graduação, desenvolvido em Flutter. Regista despesas por valor e tipo, permite filtrar por mês e apresenta uma distribuição por categoria. Ajudei a definir a estrutura da aplicação e orientei a equipa de frontend.",
     "teamProject": "PROJETO DE EQUIPA",
-    "travelLinkAria": "Ver o Travel Buddy no GitHub",
     "travelTitle": "Travel Buddy",
-    "travelDescription": "Aplicação académica de planeamento de viagens que reúne pesquisa de voos, hotéis e meteorologia, com autenticação Google e viagens guardadas."
+    "travelDescription": "Aplicação académica de planeamento de viagens que reúne pesquisa de voos, hotéis e meteorologia, com autenticação Google e viagens guardadas.",
+    "challenge": "Desafio",
+    "approach": "Abordagem",
+    "outcome": "Resultado",
+    "notebook": "Ver o notebook",
+    "chartAlt": "Gráfico de barras da despesa média das famílias em Portugal por categoria. Habitação lidera com 39,3%, seguida de alimentação com 12,9% e transportes com 12,1%.",
+    "chartCaption": "Fonte: Inquérito às Despesas das Famílias do INE, 2022–2023. Gráfico do notebook do projeto.",
+    "extractionDescription": "Desenvolvi um bot que recolhe dados de uma plataforma pública em horários definidos, substituindo pesquisas manuais para um cliente e mantendo a informação atualizada.",
+    "chartNote": "64,3% em habitação, alimentação e transportes",
+    "fireTitle": "Em que meses houve mais incêndios?",
+    "householdChallenge": "Como variam as despesas das famílias em Portugal consoante a região e o rendimento?",
+    "householdApproach": "Limpei os dados do inquérito do INE em Python, comparei despesas por região e quintil de rendimento e explorei os resultados com consultas em SQLite.",
+    "householdOutcome": "A habitação representou 39,3% da despesa média nacional. Testei também como esse peso variava em três cenários de tratamento das rendas imputadas.",
+    "fireDescription": "Analisei médias mensais de deteções por satélite entre 2018 e 2022. As deteções atingiram o pico em agosto e setembro."
   },
   "contact": {
-    "label": "04 / DIZ OLÁ",
+    "label": "DIZ OLÁ",
     "title": "Vamos conversar.",
     "copy": "Gosto de conversar sobre dados, código ou livros.",
     "email": "Email",
@@ -87,7 +94,7 @@
   "footer": {
     "credit": "Concebido e desenvolvido por Ana Estreia.",
     "email": "EMAIL",
-    "linkedin": "LINKEDIN ↗",
-    "github": "GITHUB ↗"
+    "linkedin": "LINKEDIN",
+    "github": "GITHUB"
   }
 }
