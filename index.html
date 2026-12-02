@@ -6,8 +6,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#f3f7f2" />
   <meta name="description" data-i18n-attr="content:meta.description"
-    content="Ana Estreia is a software developer with a postgraduate degree in Data Science, based in the Algarve, Portugal." />
-  <title data-i18n="meta.title">Ana Estreia's Portfolio</title>
+    content="Ana Estreia is a software developer based in the Algarve, Portugal. Explore her work in mobile development, API integration, data analysis and automation." />
+  <title data-i18n="meta.title">Ana Estreia | Software Development &amp; Data</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -38,12 +38,13 @@
   <main>
     <section id="intro" class="hero">
       <div class="hero-content">
-        <p class="eyebrow" data-i18n="hero.eyebrow">SOFTWARE DEVELOPER · DATA</p>
-        <h1><span data-i18n="hero.greeting">Hi, I'm</span> <em data-i18n="hero.name">Ana.</em>
-          <span class="hero-title-line" data-i18n="hero.titleLine">I make sense of data.</span>
-        </h1>
-        <p class="hero-copy" data-i18n="hero.copy">I’m a software developer with a postgraduate degree in Data Science. I enjoy turning messy information into something clear and useful.</p>
-        <a class="text-link" href="#featured-project" data-i18n="hero.explore">Explore my work</a>
+        <p class="eyebrow" data-i18n="hero.eyebrow">SOFTWARE DEVELOPMENT · DATA</p>
+        <h1><span data-i18n="hero.greeting">Hi, I'm</span> <em data-i18n="hero.name">Ana.</em></h1>
+        <p class="hero-copy" data-i18n="hero.copy">I’m a software developer with more than three years of experience in mobile applications and systems integration. I work with APIs and SQL day to day and have a postgraduate degree in Data Science, where I worked on data analysis and machine learning projects using Python.</p>
+        <div class="hero-links">
+          <a class="text-link" href="#software-projects" data-i18n="hero.softwareLink">Software projects</a>
+          <a class="text-link" href="#data-projects" data-i18n="hero.dataLink">Data projects</a>
+        </div>
       </div>
       <figure class="hero-atlas">
         <svg viewBox="0 0 480 338" fill="none" aria-hidden="true">
@@ -75,27 +76,83 @@
       </figure>
     </section>
 
-    <article class="featured-project" id="featured-project" aria-labelledby="featured-project-title">
-      <div>
-        <p class="eyebrow" data-i18n="projects.caseStudy">CASE STUDY</p>
-        <h2 id="featured-project-title" data-i18n="projects.householdTitle">Household spending in Portugal (2022–2023)</h2>
-        <p class="project-meta">Python · pandas · SQLite · Jupyter</p>
-        <p class="card-bottom"><a href="https://github.com/anaXtreia/portugal-household-spending-2022-2023" target="_blank" rel="noreferrer" data-i18n="projects.githubLink">VIEW ON GITHUB</a></p>
+    <section id="projects" class="content-section">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="projects.label">SELECTED WORK</p>
+        <h2 data-i18n="projects.title">Projects</h2>
       </div>
-      <dl class="case-details">
-        <div><dt data-i18n="projects.challenge">Challenge</dt><dd data-i18n="projects.householdChallenge">How does household spending vary across Portugal by region and income?</dd></div>
-        <div><dt data-i18n="projects.approach">Approach</dt><dd data-i18n="projects.householdApproach">I cleaned the INE survey data in Python, compared spending by region and income quintile, and explored the results with SQLite queries.</dd></div>
-        <div><dt data-i18n="projects.outcome">Outcome</dt><dd data-i18n="projects.householdOutcome">Housing alone accounted for 39.3% of average spending nationwide. I also tested how that share changed under three ways of treating imputed rent.</dd></div>
-      </dl>
-      <figure class="project-figure">
-        <img src="assets/household-spending.png" width="790" height="540" loading="lazy"
-          alt="Bar chart of average household spending in Portugal by category. Housing leads at 39.3%, followed by food at 12.9% and transport at 12.1%." data-i18n-attr="alt:projects.chartAlt" />
-        <figcaption>
-          <span class="chart-note" data-i18n="projects.chartNote">64.3% across housing, food and transport</span>
-          <span data-i18n="projects.chartCaption">Source: INE Household Budget Survey, 2022–2023. Chart from the project notebook.</span>
-        </figcaption>
-      </figure>
-    </article>
+      <div class="project-tracks">
+        <section id="software-projects" aria-labelledby="software-projects-title">
+          <h3 id="software-projects-title" data-i18n="projects.softwareHeading">Software Development</h3>
+          <ul class="project-grid">
+            <li class="project-card">
+              <h4 data-i18n="projects.extractionTitle">Automated data extraction</h4>
+              <p data-i18n="projects.extractionDescription">I built a bot that collects data from a public platform on a schedule, replacing manual lookups for a client and keeping the data up to date.</p>
+              <div class="card-bottom"><span>JavaScript · PHP</span></div>
+            </li>
+            <li class="project-card">
+              <h4 data-i18n="projects.travelTitle">Travel Buddy</h4>
+              <p data-i18n="projects.travelDescription">Academic trip-planning app bringing flight, hotel and weather searches together, with Google authentication
+                and saved trips.</p>
+              <div class="card-bottom"><span>Java · Spring Boot · APIs</span><a href="https://github.com/anaXtreia/travel-buddy" target="_blank" rel="noreferrer" data-i18n="projects.githubLink">VIEW ON GITHUB</a></div>
+            </li>
+            <li class="project-card">
+              <h4 data-i18n="projects.financeTitle">Personal finance app</h4>
+              <p data-i18n="projects.financeDescription">Postgraduate team project in Flutter. Tracks expenses by amount and type, filters by month and shows a
+                breakdown by category. I helped define the app structure and guided the frontend team.</p>
+              <div class="card-bottom"><span>Flutter · Dart</span><span data-i18n="projects.teamProject">TEAM PROJECT</span></div>
+            </li>
+          </ul>
+        </section>
+        <section id="data-projects" aria-labelledby="data-projects-title">
+          <h3 id="data-projects-title" data-i18n="projects.dataHeading">Data</h3>
+          <ul class="project-grid">
+            <li class="project-card">
+              <h4 data-i18n="projects.householdTitle">Household spending in Portugal (2022–2023)</h4>
+              <p data-i18n="projects.householdSummary">I used Python and SQLite to compare how households spend across regions and income groups in Portugal.</p>
+              <div class="card-bottom"><span>Python · pandas · SQLite</span><a href="#featured-project" data-i18n="projects.readCaseStudy">Read the case study</a></div>
+            </li>
+            <li class="project-card" id="wildfires">
+              <h4 data-i18n="projects.fireTitle">When were wildfires most frequent?</h4>
+              <p data-i18n="projects.fireDescription">I analysed monthly averages from satellite detections between 2018 and 2022. Detections peaked in August and September.</p>
+              <div class="card-bottom">
+                <span>Python · pandas · Matplotlib</span>
+                <a href="https://github.com/anaXtreia/data_science_trabalhos_praticos/blob/main/Ambientes_de_Programa%C3%A7%C3%A3o_para_Ciencia_de_Dados/P1_analise_dados_incendios.ipynb" target="_blank" rel="noreferrer"
+                  data-i18n="projects.notebook">View the notebook</a>
+              </div>
+            </li>
+            <li class="project-card">
+              <h4 data-i18n="projects.dataTitle">Data Science coursework</h4>
+              <p data-i18n="projects.dataDescription">Postgraduate practical work in data analysis and machine learning, including satellite wildfire analysis,
+                prediction of students’ academic outcomes, and CNN and NLP classification experiments.</p>
+              <div class="card-bottom"><span>Python · Jupyter</span><a href="https://github.com/anaXtreia/data_science_trabalhos_praticos" target="_blank" rel="noreferrer" data-i18n="projects.githubLink">VIEW ON GITHUB</a></div>
+            </li>
+          </ul>
+        </section>
+      </div>
+
+      <article class="featured-project" id="featured-project" aria-labelledby="featured-project-title">
+        <div>
+          <p class="eyebrow" data-i18n="projects.caseStudy">CASE STUDY</p>
+          <h3 id="featured-project-title" data-i18n="projects.householdTitle">Household spending in Portugal (2022–2023)</h3>
+          <p class="project-meta">Python · pandas · SQLite · Jupyter</p>
+          <p class="card-bottom"><a href="https://github.com/anaXtreia/portugal-household-spending-2022-2023" target="_blank" rel="noreferrer" data-i18n="projects.githubLink">VIEW ON GITHUB</a></p>
+        </div>
+        <dl class="case-details">
+          <div><dt data-i18n="projects.challenge">Challenge</dt><dd data-i18n="projects.householdChallenge">How does household spending vary across Portugal by region and income?</dd></div>
+          <div><dt data-i18n="projects.approach">Approach</dt><dd data-i18n="projects.householdApproach">I cleaned the INE survey data in Python, compared spending by region and income quintile, and explored the results with SQLite queries.</dd></div>
+          <div><dt data-i18n="projects.outcome">Outcome</dt><dd data-i18n="projects.householdOutcome">Housing alone accounted for 39.3% of average spending nationwide. I also tested how that share changed under three ways of treating imputed rent.</dd></div>
+        </dl>
+        <figure class="project-figure">
+          <img src="assets/household-spending.png" width="790" height="540" loading="lazy"
+            alt="Bar chart of average household spending in Portugal by category. Housing leads at 39.3%, followed by food at 12.9% and transport at 12.1%." data-i18n-attr="alt:projects.chartAlt" />
+          <figcaption>
+            <span class="chart-note" data-i18n="projects.chartNote">64.3% across housing, food and transport</span>
+            <span data-i18n="projects.chartCaption">Source: INE Household Budget Survey, 2022–2023. Chart from the project notebook.</span>
+          </figcaption>
+        </figure>
+      </article>
+    </section>
 
     <section id="about-me" class="content-section">
       <div class="section-heading">
@@ -105,7 +162,7 @@
       <div class="about-grid">
         <div class="about-copy">
           <p data-i18n="about.paragraph1">I’m a software developer with a BSc in Computer Engineering from the University of Algarve and a postgraduate degree in Data Science from the Polytechnic Institute of Portalegre.</p>
-          <p data-i18n="about.paragraph2">Day to day, I work with APIs, SQL and mobile apps, which means moving data between systems and making sure it arrives clean. It’s the part I enjoy most, and the reason I went deeper into data.</p>
+          <p data-i18n="about.paragraph2">In my day-to-day work, I build cross-platform apps with Flutter, prototype integrations and use SQL and APIs to keep internal applications up to date. In my data projects, I use Python to explore topics like household spending and wildfires.</p>
           <p data-i18n="about.paragraph3">Outside work, I follow developments in science and read... quite a lot.</p>
         </div>
         <aside class="stack-card" aria-label="Technologies" data-i18n-attr="aria-label:about.toolsAria">
@@ -125,7 +182,7 @@
             </ul>
           </div>
           <div class="tool-group">
-            <h3 data-i18n="about.development">Development</h3>
+            <h3 data-i18n="about.development">Software Development</h3>
             <ul class="tech-stack">
               <li>PHP</li>
               <li>JavaScript</li>
@@ -159,10 +216,10 @@
             <p class="date" data-i18n="experience.currentDate">SEP 2023 — PRESENT</p>
           </div>
           <ul class="experience-list">
+            <li data-i18n="experience.bullet3">Develop cross-platform mobile apps with Flutter, integrated with backend APIs.</li>
             <li data-i18n="experience.bullet1">Extract and manipulate data from SQL databases and APIs to keep internal applications running on
               accurate, up-to-date information.</li>
             <li data-i18n="experience.bullet2">Built an automated data-extraction solution that replaced manual lookups for a consulting client.</li>
-            <li data-i18n="experience.bullet3">Develop cross-platform mobile apps with Flutter, integrated with backend APIs.</li>
             <li data-i18n="experience.bullet4">Researched and prototyped integrations for internal projects.</li>
           </ul>
         </article>
@@ -203,52 +260,10 @@
       </div>
     </section>
 
-    <section id="projects" class="content-section">
-      <div class="section-heading">
-        <p class="eyebrow" data-i18n="projects.label">SELECTED WORK</p>
-        <h2 data-i18n="projects.title">Projects</h2>
-      </div>
-      <ul class="project-grid">
-        <li class="project-card" id="wildfires">
-          <h3 data-i18n="projects.fireTitle">When were wildfires most frequent?</h3>
-          <p data-i18n="projects.fireDescription">I analysed monthly averages from satellite detections between 2018 and 2022. Detections peaked in August and September.</p>
-          <div class="card-bottom">
-            <span>Python · pandas · Matplotlib</span>
-            <a href="https://github.com/anaXtreia/data_science_trabalhos_praticos/blob/main/Ambientes_de_Programa%C3%A7%C3%A3o_para_Ciencia_de_Dados/P1_analise_dados_incendios.ipynb" target="_blank" rel="noreferrer"
-              data-i18n="projects.notebook">View the notebook</a>
-          </div>
-        </li>
-        <li class="project-card">
-          <h3 data-i18n="projects.extractionTitle">Automated data extraction</h3>
-          <p data-i18n="projects.extractionDescription">I built a bot that collects data from a public platform on a schedule, replacing manual lookups for a client and keeping the data up to date.</p>
-          <div class="card-bottom"><span>JavaScript · PHP</span></div>
-        </li>
-        <li class="project-card">
-          <h3 data-i18n="projects.dataTitle">Data Science coursework</h3>
-          <p data-i18n="projects.dataDescription">Postgraduate practical work in data analysis and machine learning, including satellite wildfire analysis,
-            prediction of students’ academic outcomes, and CNN and NLP classification experiments.</p>
-          <div class="card-bottom"><span>Python · Jupyter</span><a href="https://github.com/anaXtreia/data_science_trabalhos_praticos" target="_blank" rel="noreferrer" data-i18n="projects.githubLink">VIEW ON GITHUB</a></div>
-        </li>
-
-        <li class="project-card">
-          <h3 data-i18n="projects.financeTitle">Personal finance app</h3>
-          <p data-i18n="projects.financeDescription">Postgraduate team project in Flutter. Tracks expenses by amount and type, filters by month and shows a
-            breakdown by category. I helped define the app structure and guided the frontend team.</p>
-          <div class="card-bottom"><span>Flutter · Dart</span><span data-i18n="projects.teamProject">TEAM PROJECT</span></div>
-        </li>
-        <li class="project-card">
-          <h3 data-i18n="projects.travelTitle">Travel Buddy</h3>
-          <p data-i18n="projects.travelDescription">Academic trip-planning app bringing flight, hotel and weather searches together, with Google authentication
-            and saved trips.</p>
-          <div class="card-bottom"><span>Java · Spring Boot · APIs</span><a href="https://github.com/anaXtreia/travel-buddy" target="_blank" rel="noreferrer" data-i18n="projects.githubLink">VIEW ON GITHUB</a></div>
-        </li>
-      </ul>
-    </section>
-
     <section id="contact" class="content-section contact-section">
       <p class="eyebrow" data-i18n="contact.label">SAY HELLO</p>
       <h2 data-i18n="contact.title">Let’s talk.</h2>
-      <p class="contact-copy" data-i18n="contact.copy">Always happy to chat about data, code or books.</p>
+      <p class="contact-copy" data-i18n="contact.copy">I’m open to roles in software development and data. Get in touch by email or LinkedIn.</p>
       <div class="contact-links">
         <a href="mailto:anaestreia.w@gmail.com"><i class="fa-regular fa-envelope" aria-hidden="true"></i> <span data-i18n="contact.email">Email</span></a>
         <a href="https://www.linkedin.com/in/ana-estreia/" target="_blank" rel="noreferrer"><i

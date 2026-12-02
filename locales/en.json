@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Ana Estreia's Portfolio",
-    "description": "Ana Estreia is a software developer with a postgraduate degree in Data Science, based in the Algarve, Portugal."
+    "title": "Ana Estreia | Software Development & Data",
+    "description": "Ana Estreia is a software developer based in the Algarve, Portugal. Explore her work in mobile development, API integration, data analysis and automation."
   },
   "nav": {
     "aria": "Main navigation",
@@ -14,24 +14,24 @@
     "languageAria": "Choose language"
   },
   "hero": {
-    "eyebrow": "SOFTWARE DEVELOPER · DATA",
+    "eyebrow": "SOFTWARE DEVELOPMENT · DATA",
     "greeting": "Hi, I'm",
     "name": "Ana.",
-    "titleLine": "I make sense of data.",
-    "copy": "I’m a software developer with a postgraduate degree in Data Science. I enjoy turning messy information into something clear and useful.",
-    "explore": "Explore my work"
+    "copy": "I’m a software developer with more than three years of experience in mobile applications and systems integration. I work with APIs and SQL day to day and have a postgraduate degree in Data Science, where I worked on data analysis and machine learning projects using Python.",
+    "softwareLink": "Software projects",
+    "dataLink": "Data projects"
   },
   "about": {
     "label": "A LITTLE ABOUT ME",
     "titleFirst": "Curious by nature.",
     "titleSecond": "Engineer by choice.",
     "paragraph1": "I’m a software developer with a BSc in Computer Engineering from the University of Algarve and a postgraduate degree in Data Science from the Polytechnic Institute of Portalegre.",
-    "paragraph2": "Day to day, I work with APIs, SQL and mobile apps, which means moving data between systems and making sure it arrives clean. It’s the part I enjoy most, and the reason I went deeper into data.",
+    "paragraph2": "In my day-to-day work, I build cross-platform apps with Flutter, prototype integrations and use SQL and APIs to keep internal applications up to date. In my data projects, I use Python to explore topics like household spending and wildfires.",
     "paragraph3": "Outside work, I follow developments in science and read... quite a lot.",
     "toolsAria": "Technologies",
     "toolsTitle": "TOOLS I WORK WITH",
     "data": "Data",
-    "development": "Development"
+    "development": "Software Development"
   },
   "experience": {
     "label": "WHERE I’VE BEEN",
@@ -81,12 +81,16 @@
     "householdChallenge": "How does household spending vary across Portugal by region and income?",
     "householdApproach": "I cleaned the INE survey data in Python, compared spending by region and income quintile, and explored the results with SQLite queries.",
     "householdOutcome": "Housing alone accounted for 39.3% of average spending nationwide. I also tested how that share changed under three ways of treating imputed rent.",
-    "fireDescription": "I analysed monthly averages from satellite detections between 2018 and 2022. Detections peaked in August and September."
+    "fireDescription": "I analysed monthly averages from satellite detections between 2018 and 2022. Detections peaked in August and September.",
+    "softwareHeading": "Software Development",
+    "dataHeading": "Data",
+    "householdSummary": "I used Python and SQLite to compare how households spend across regions and income groups in Portugal.",
+    "readCaseStudy": "Read the case study"
   },
   "contact": {
     "label": "SAY HELLO",
     "title": "Let’s talk.",
-    "copy": "Always happy to chat about data, code or books.",
+    "copy": "I’m open to roles in software development and data. Get in touch by email or LinkedIn.",
     "email": "Email",
     "linkedin": "LinkedIn",
     "github": "GitHub"

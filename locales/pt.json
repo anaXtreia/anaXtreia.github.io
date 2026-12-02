@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Portfólio de Ana Estreia",
-    "description": "Ana Estreia é programadora, tem uma pós-graduação em Ciência de Dados e vive no Algarve, Portugal."
+    "title": "Ana Estreia | Programação e Dados",
+    "description": "Ana Estreia é programadora no Algarve, Portugal. Explora os seus projetos de desenvolvimento móvel, integração de APIs, análise de dados e automação."
   },
   "nav": {
     "aria": "Navegação principal",
@@ -14,24 +14,24 @@
     "languageAria": "Escolher idioma"
   },
   "hero": {
-    "eyebrow": "PROGRAMADORA · DADOS",
+    "eyebrow": "PROGRAMAÇÃO · DADOS",
     "greeting": "Olá, sou a",
     "name": "Ana.",
-    "titleLine": "Dou sentido aos dados.",
-    "copy": "Sou programadora e tenho uma pós-graduação em Ciência de Dados. Gosto de transformar informação desorganizada em algo claro e útil.",
-    "explore": "Explora o meu trabalho"
+    "copy": "Sou programadora com mais de três anos de experiência em aplicações móveis e integração de sistemas. Trabalho com APIs e SQL no dia a dia e tenho uma pós-graduação em Ciência de Dados, onde desenvolvi projetos de análise e aprendizagem automática com Python.",
+    "softwareLink": "Projetos de Programação",
+    "dataLink": "Projetos de Dados"
   },
   "about": {
     "label": "SOBRE MIM",
     "titleFirst": "Curiosa por natureza.",
     "titleSecond": "Engenheira por escolha.",
     "paragraph1": "Sou programadora, licenciada em Engenharia Informática pela Universidade do Algarve, e tenho uma pós-graduação em Ciência de Dados pelo Instituto Politécnico de Portalegre.",
-    "paragraph2": "No dia a dia, trabalho com APIs, SQL e aplicações móveis. Isso implica transferir dados entre sistemas e garantir que chegam corretamente. É a parte de que mais gosto e o motivo que me levou a aprofundar os meus conhecimentos em dados.",
+    "paragraph2": "No dia a dia, desenvolvo aplicações multiplataforma com Flutter, crio protótipos de integrações e uso SQL e APIs para manter aplicações internas atualizadas. Nos meus projetos de dados, uso Python para explorar temas como as despesas das famílias e os incêndios florestais.",
     "paragraph3": "Fora do trabalho, acompanho as novidades da ciência e leio... bastante.",
     "toolsAria": "Tecnologias",
     "toolsTitle": "FERRAMENTAS QUE UTILIZO",
     "data": "Dados",
-    "development": "Desenvolvimento"
+    "development": "Programação"
   },
   "experience": {
     "label": "PERCURSO PROFISSIONAL",
@@ -81,12 +81,16 @@
     "householdChallenge": "Como variam as despesas das famílias em Portugal consoante a região e o rendimento?",
     "householdApproach": "Limpei os dados do inquérito do INE em Python, comparei despesas por região e quintil de rendimento e explorei os resultados com consultas em SQLite.",
     "householdOutcome": "A habitação representou 39,3% da despesa média nacional. Testei também como esse peso variava em três cenários de tratamento das rendas imputadas.",
-    "fireDescription": "Analisei médias mensais de deteções por satélite entre 2018 e 2022. As deteções atingiram o pico em agosto e setembro."
+    "fireDescription": "Analisei médias mensais de deteções por satélite entre 2018 e 2022. As deteções atingiram o pico em agosto e setembro.",
+    "softwareHeading": "Programação",
+    "dataHeading": "Dados",
+    "householdSummary": "Usei Python e SQLite para comparar as despesas das famílias em Portugal por região e nível de rendimento.",
+    "readCaseStudy": "Ler o estudo de caso"
   },
   "contact": {
     "label": "DIZ OLÁ",
     "title": "Vamos conversar.",
-    "copy": "Gosto de conversar sobre dados, código ou livros.",
+    "copy": "Estou aberta a oportunidades em Programação e Dados. Podes contactar-me por email ou LinkedIn.",
     "email": "Email",
     "linkedin": "LinkedIn",
     "github": "GitHub"
