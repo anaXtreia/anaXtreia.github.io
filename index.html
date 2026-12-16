@@ -110,7 +110,7 @@
             <li class="project-card">
               <h4 data-i18n="projects.householdTitle">Household spending in Portugal (2022–2023)</h4>
               <p data-i18n="projects.householdSummary">I used Python and SQLite to compare how households spend across regions and income groups in Portugal.</p>
-              <div class="card-bottom"><span>Python · pandas · SQLite</span><a href="#featured-project" data-i18n="projects.readCaseStudy">Read the case study</a></div>
+              <div class="card-bottom"><span>Python · pandas · SQLite · Power BI</span><a href="#featured-project" data-i18n="projects.readCaseStudy">Read the case study</a></div>
             </li>
             <li class="project-card" id="wildfires">
               <h4 data-i18n="projects.fireTitle">When were wildfires most frequent?</h4>
@@ -135,20 +135,20 @@
         <div>
           <p class="eyebrow" data-i18n="projects.caseStudy">CASE STUDY</p>
           <h3 id="featured-project-title" data-i18n="projects.householdTitle">Household spending in Portugal (2022–2023)</h3>
-          <p class="project-meta">Python · pandas · SQLite · Jupyter</p>
+          <p class="project-meta">Python · pandas · SQLite · Jupyter · Power BI</p>
           <p class="card-bottom"><a href="https://github.com/anaXtreia/portugal-household-spending-2022-2023" target="_blank" rel="noreferrer" data-i18n="projects.githubLink">VIEW ON GITHUB</a></p>
         </div>
         <dl class="case-details">
           <div><dt data-i18n="projects.challenge">Challenge</dt><dd data-i18n="projects.householdChallenge">How does household spending vary across Portugal by region and income?</dd></div>
-          <div><dt data-i18n="projects.approach">Approach</dt><dd data-i18n="projects.householdApproach">I cleaned the INE survey data in Python, compared spending by region and income quintile, and explored the results with SQLite queries.</dd></div>
-          <div><dt data-i18n="projects.outcome">Outcome</dt><dd data-i18n="projects.householdOutcome">Housing alone accounted for 39.3% of average spending nationwide. I also tested how that share changed under three ways of treating imputed rent.</dd></div>
+          <div><dt data-i18n="projects.approach">Approach</dt><dd data-i18n="projects.householdApproach">I cleaned the INE survey data in Python, explored the results with SQLite, and built an interactive Power BI report to compare spending by category, region and income quintile.</dd></div>
+          <div><dt data-i18n="projects.outcome">Outcome</dt><dd data-i18n="projects.householdOutcome">Housing accounted for 39.3% of average spending nationwide in the published figures. Its share was 34.1% with model-based imputed rent and 16.4% when households’ rental estimates were excluded.</dd></div>
         </dl>
         <figure class="project-figure">
-          <img src="assets/household-spending.png" width="790" height="540" loading="lazy"
-            alt="Bar chart of average household spending in Portugal by category. Housing leads at 39.3%, followed by food at 12.9% and transport at 12.1%." data-i18n-attr="alt:projects.chartAlt" />
+          <img src="assets/power-bi-dashboard.png" width="2820" height="1730" loading="lazy"
+            alt="Power BI dashboard of household spending in Portugal by category, region and income quintile, with three housing scenarios." data-i18n-attr="alt:projects.chartAlt" />
           <figcaption>
-            <span class="chart-note" data-i18n="projects.chartNote">64.3% across housing, food and transport</span>
-            <span data-i18n="projects.chartCaption">Source: INE Household Budget Survey, 2022–2023. Chart from the project notebook.</span>
+            <a class="chart-note" href="assets/power-bi-dashboard.png" data-i18n="projects.chartNote">Open the dashboard image at full size</a>
+            <span data-i18n="projects.chartCaption">Source — Statistics Portugal (INE), 2022–2023 Household Budget Survey.</span>
           </figcaption>
         </figure>
       </article>
